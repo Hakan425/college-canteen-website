@@ -19,8 +19,4 @@ A simple, responsive canteen website built with only HTML, CSS and JavaScript.
 | `style.css` | Styling and responsive design |
 | `script.js` | Cart logic (add, remove, clear, total) |
 
-## How to run
-Download all three files into one folder and open `index.html` in any browser.
 
-## Note
-No login, online payment or real order processing is included, as per the question.
